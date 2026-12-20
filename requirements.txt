@@ -1,0 +1,6 @@
+mediapipe==0.10.32
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+pytorch-lightning==2.5.1
+scikit-image==0.25.2
+sentencepiece==0.2.1
